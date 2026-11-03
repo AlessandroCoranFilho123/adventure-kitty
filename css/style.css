@@ -15,6 +15,19 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem; /* compensa a navegação fixa nas âncoras */
+}
+
+/* Acessibilidade: indicador de foco visível para navegação por teclado */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 2px;
+  border-radius: 0.25rem;
+}
+
 body {
   font-family: var(--font-main);
   background-color: var(--bg-color-dark);
@@ -119,6 +132,21 @@ h1 {
   box-shadow: 0 0.5rem 1.25rem rgba(0, 160, 253, 0.4); /* 8px 20px */
 }
 
+/* Estado do botão enquanto o jogo não foi lançado */
+.botao:disabled {
+  cursor: default;
+  background-color: var(--btn-color);
+  color: rgba(255, 255, 255, 0.75);
+  transform: none;
+  box-shadow: 0 0.25rem 0.9375rem rgba(0, 0, 0, 0.3);
+}
+
+.hero-note {
+  margin-top: 1.25rem; /* 20px */
+  font-size: 0.9rem;
+  color: #8b949e;
+}
+
 .content-section {
   padding: 5rem 1.25rem; /* 80px 20px */
   max-width: 75rem; /* 1200px */
@@ -164,7 +192,14 @@ h3 {
   font-size: 1.1rem; /* 17.6px */
   text-align: justify;
   line-height: 1.8;
+}
+
+.texto1 p {
   margin: 0;
+}
+
+.texto1 p + p {
+  margin-top: 1.25em;
 }
 
 .cards-container {
