@@ -46,6 +46,9 @@ AdventureKitty/
 ├── index.html
 ├── css/
 │   └── style.css
+├── js/
+│   └── script.js
+├── vercel.json
 └── imagens/
     ├── captura_de_tela1.webp ... captura_de_tela3.webp
     └── favicon.ico
