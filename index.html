@@ -6,10 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
       content="Site oficial do Adventure Kitty, jogo de ação e aventura 2D (top-down) em pixel art, em desenvolvimento: conheça a história de Neko e os requisitos do sistema.">
+    <meta name="theme-color" content="#0d1117">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-      href="https://fonts.googleapis.com/css2?family=Iansui&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Iansui&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap"
       rel="stylesheet">
 
     <link rel="icon" type="image/x-icon" sizes="16x16" href="/imagens/favicon.ico">
@@ -19,9 +20,20 @@
 
 <body>
 
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
   <header>
     <nav>
-      <ul>
+      <button class="nav-toggle" type="button" aria-label="Abrir menu de navegação" aria-expanded="false"
+        aria-controls="menu-principal">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+      <ul id="menu-principal">
         <li><a href="#inicio">Início</a></li>
         <li><a href="#historia">História</a></li>
         <li><a href="#detalhes">Requisitos</a></li>
@@ -39,7 +51,7 @@
     </div>
   </section>
 
-  <main>
+  <main id="conteudo">
     <section id="historia" class="content-section">
       <h2>História</h2>
       <div class="texto-container">
@@ -98,6 +110,7 @@
     </div>
   </footer>
 
+  <script src="/js/script.js"></script>
 </body>
 
 </html>
