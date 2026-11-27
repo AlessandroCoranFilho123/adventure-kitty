@@ -18,6 +18,20 @@
 - **Context7:** MCP no workspace (`.zcode/config.json`); repository ID `6fc573dde9684532` (indexação pendente).
 - **Assets:** `tools/asset_coverage.py` — cobertura 100% (42 arquivos registrados em ASSET_REGISTRY §2.5.1); gate `--gate` para PD-12/PD-30 (16 não-redistribuíveis).
 
+### Input replay determinístico + overlay de debug (G57)
+
+- **`tests/replay/replay_runner.gd`:** regressão de combate em frames EXATOS — input JSON por frame de física, expectativas de estado (G3 end-to-end via input real: parry perfeito = postura de Neko intacta, +20 no inimigo, FLINCHED; imperfeito = custo 3.0 sem flinch). Determinismo verificado (traces idênticos).
+- **`tests/replays/`:** `parry_perfeito_basico`, `parry_imperfeito_bloqueio`, `calibracao_ia` (recalibração de frames).
+- **Overlay `AK_DEBUG=1`:** `CombatDebugHud` (estado FSM, postura, vida, janela/cooldown do parry, inimigo mais próximo).
+- Suíte 8.5 no TEST_PLAN; passo novo no CI; TOOLBOX: os 2 itens de prioridade máxima do criador → FEITO.
+
+### Context7 — fonte pública gratuita (G56)
+
+- **Docs7 descartado:** plano pago para repo privado; tornar o repo público vetado pelo gate PD-12/PD-30.
+- **Publicação:** corpus `docs/` (sem archive) espelhado no site público + `llms.txt` (43 docs) — commit `2e0ceb1`.
+- **Índice:** libraryId `/llmstxt/adventure-kitty_vercel_app_llms_txt` (~198K tokens, parse completo, consulta verificada).
+- **Manutenção:** docs são snapshot — copiar `docs/` para o site + push + refresh da fonte após alterações.
+
 ### Rodadas 9–11 (G51–G53) — implementadas em 27/11, registradas no DECISIONS nesta sessão
 
 - **G51:** trilhas novas (`japanese.mp3`/`cutscene.mp3`), aba Acessibilidade (Q25) + bus Ambience + escala de UI, página da Pílula Curativa no carrossel, design da árvore de habilidades enviado (§8 pendente).
