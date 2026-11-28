@@ -17,6 +17,13 @@
 - **Testes:** suíte `test_kingdom_objectives` nova (4/4 suítes verdes); bateria completa 8/8 (import, unitários, smoke 3D, cutscene, flow, aceitação, menu headless, **live 54/54 sem regressão**) + replays.
 - Fases 2–4 do sistema de mapas aguardam as respostas 1B do criador.
 
+### Sistema de mapas — Fases 2 e 3 concluídas (G59, respostas 1B aplicadas)
+
+- **1B:** Zephyros sempre disponível (reinos sem mapa sob névoa); check do miniboss do santuário só com a Chave Especial aberta; Ignis entra como objetivo pendente (100% só com ele); gamepad de `map_toggle_scope` = **dpad↑**; layout de Zephyros segue bloqueado (Fase 4) até o criador definir.
+- **Fase 2 — mapa-base real:** captura ortográfica no Godot da cena real com sol cartográfico (relevo nas bandas do toon), estilo reprodutível por `tools/map_style.py` com a paleta da carta → `assets/ui/map_kirigakure_terrain.png` (2048², ~9,3 px/m). Transformação mundo→mapa documentada em `kingdom_maps.gd` e PROVADA por teste (banco/chave especial caem nos pixels esperados).
+- **Fase 3 — UI e navegação:** aba Mapa com o mapa real (selo/bússola/cartucho mantidos), título centralizado + **% de exploração** do reino, marcadores de tamanho constante (baús/minibosses/chefe pendente com check ao lado quando concluídos; Neko laranja com orientação real; pontos de descanso descobertos), **zoom (roda) e arrasto**, **C alterna reino ↔ Zephyros** voltando ao último reino, névoa nos 9 reinos sem mapa (desabilitados em clique/teclado/gamepad; a textura nem é carregada); Zephyros = PLACEHOLDER **PROVISÓRIO** (Fase 4 bloqueada).
+- **Evidências:** `build/captures/map_ui_reino.png` / `map_ui_zephyros.png`. Live 54/54 (re-run após flake conhecido).
+
 ## 2026-11-27
 
 ### Side task G54 — reestruturação para agentes (registro estruturado, higiene de docs, CI, Godot nativo, cobertura de assets)
