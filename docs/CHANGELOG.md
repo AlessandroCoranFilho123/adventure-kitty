@@ -6,6 +6,17 @@
 
 ---
 
+## 2026-11-28
+
+### Sistema de mapas — Fase 1 (fundação de dados) + correções de UI (G59)
+
+- **UI do inventário:** títulos internos duplicados das 3 abas removidos (o nome fica só na ABA); nome do reino CENTRALIZADO na aba Mapa; marcador ilustrativo sem posição canônica REMOVIDO do `map_kirigakure.svg`.
+- **Decisões do criador registradas (6):** acesso pela aba Mapa (E, sem `open_map`); ação nova `map_toggle_scope` (**C**, remapeável — gamepad pendente 1B-e); mapas de reino COMPRADOS com Kirigakure único liberado; marcadores de baú/miniboss sempre visíveis desde a posse; marcador de Neko + pontos de descanso descobertos; **exploração % por reino = (baús + minibosses + chefes)/total × 100** — EMENDA a G28/GDD 11.5 (sem áreas secretas nem descoberta de terreno).
+- **`KingdomObjectives`:** registro com IDs estáveis (10 objetivos de Kirigakure); estados NO registro (sobrevivem ao despawn/recriação dos nós); posições REAIS injetadas pela cena; exploração com guarda/clamp; `maps_owned` + concessão testável — sem loja (PD-25).
+- **SAVE_VERSION 6** + migração v5→v6; **bug de migração pré-existente corrigido** (bloco v2→v3 rodava para toda versão e recolocava defaults sobre saves reais v4/v5 — exposto pelo teste novo).
+- **Testes:** suíte `test_kingdom_objectives` nova (4/4 suítes verdes); bateria completa 8/8 (import, unitários, smoke 3D, cutscene, flow, aceitação, menu headless, **live 54/54 sem regressão**) + replays.
+- Fases 2–4 do sistema de mapas aguardam as respostas 1B do criador.
+
 ## 2026-11-27
 
 ### Side task G54 — reestruturação para agentes (registro estruturado, higiene de docs, CI, Godot nativo, cobertura de assets)

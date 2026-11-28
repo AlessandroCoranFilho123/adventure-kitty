@@ -192,7 +192,7 @@ G47/G51/G53) sem linha própria — completados pela varredura de cobertura
 | `assets/shaders/menu_background.gdshader` · `assets/shaders/outline.gdshader` | shaders | gerados no projeto (fundo procedural do menu; outline = next_pass do toon) | autoria própria | G40 menu principal; cel shading G39/G47 | 27/11/2026 |
 | `assets/sprites/ui_pill_icon.png` | sprite | gerado por código (P5 — ícone pixel-art 16×16 provisório; arte do criador substitui) | autoria própria | página da Pílula Curativa no carrossel (Q5) | 27/11/2026 |
 | `assets/ui/hud/pill_placeholder.png` | sprite | placeholder do projeto | autoria própria | ícone da cura na hotbar | 27/11/2026 |
-| `assets/ui/map_kirigakure.svg` | arte vetorial | gerada no projeto (G47 — réplica do `map.html` do criador) | autoria própria | aba Mapa do inventário (carta ilustrada) | 27/11/2026 |
+| `assets/ui/map_kirigakure.svg` | arte vetorial | gerada no projeto (G47 — réplica do `map.html` do criador); marcador ilustrativo sem posição canônica REMOVIDO em 28/11/2026 (G59) | autoria própria | aba Mapa do inventário (carta ilustrada) | 27/11/2026 |
 
 # 3. Estrutura de registro para assets futuros
 
