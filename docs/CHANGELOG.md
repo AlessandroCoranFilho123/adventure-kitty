@@ -6,6 +6,24 @@
 
 ---
 
+## 2026-11-28 (rodada 2 — PD-11 e auditoria)
+
+### G60 — PD-11 RESOLVIDA: o gancho (equipamento do chefe de Zuleida)
+
+- **Spec funcional CONFIRMADA pelo criador:** gancho = EXCLUSIVAMENTE exploração (puxa Neko até pontos de ancoragem escolhidos em mira assistida, termina em pé); 0 dano, sem efeito em inimigos; só no chão; alcance CURTO; obtido do chefe de Zuleida (reino 4) como recompensa direta; SEM melhorias; usável em todos os reinos posteriores; NECESSÁRIO para a campanha (dungeons com caminhos exclusivos) e para 100% de exploração.
+- Registrado em DECISIONS G60 + ITEMS §0.1 + emenda D21 + KINGDOMS §2.1; PD-11 arquivada; PD-26 parcialmente respondida. Parâmetros numéricos ficam PROPOSTO para testes de gameplay.
+
+### G61 — auditoria externa do PENDING processada
+
+- **PENDING reestruturado** pela auditoria anexada: §7 Resolvidas (15 linhas arquivadas), tabela de bloqueios GERADA das linhas abertas, typos, PD-31 desriscado, PD-30 lista atualizada (kirigakure_theme saiu — removida G51; japanese/cutscene entraram), PD-03 restrito, PD-02 com G50, PD-01 mescla 01a, regra do cabeçalho permite implementação provisória SINALIZADA.
+- **Reconciliações:** PD-33 × Q18 (Kirigakure = exceção formal), PD-20 × CAMPAIGN_BEATS (contagem = dedução), PD-34 critério técnico PROPOSTO, **PD-40 nova** (conflitos da árvore + teto 54).
+- **Propagações:** D17 (PD-39), PD-21 em GDD/ACCESSIBILITY/WS-014 (G46), GAME_BALANCE (PD-33), SAVE_SCHEMA (`map_unlocked` = legado do minimapa).
+- **Audit stale (já corrigidos antes):** tabela DIA-01, COMBAT_GATE/TEST_PLAN/ROADMAP (PASS integral), ASSET_BACKLOG C-04, G48 duplicado. **C3 rejeitado com verificação:** MenuButton/Container1/Selected/MenuButton2 ESTÃO em uso (ui_theme/hud_3d) — PD-12 segue aberta.
+
+### Spec `hud.html` recebida (28/11 — réplica pendente de rodada)
+
+- HUD (`hud.html`): corações (5) topo-esquerda, barra de postura abaixo, hotbar topo-direita (primária laranja 76px + secundária 64px com 4 pontos de carga da pílula), painel do Crunchies bottom-right 48px; media queries ≤768/≤375 e prefers-reduced-motion. Réplica Godot pendente de rodada própria (design scale ÷2).
+
 ## 2026-11-28
 
 ### Sistema de mapas — Fase 1 (fundação de dados) + correções de UI (G59)
