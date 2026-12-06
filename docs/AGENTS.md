@@ -1,5 +1,3 @@
-<!-- COPIA PUBLICADA — a versão canônica vive no repositório do jogo (Adventure_Kitty_Game, privado). Atualizar lá primeiro; esta cópia acompanha a publicação da documentação. -->
-
 # AGENTS.md — Adventure Kitty
 
 Instruções práticas para qualquer agente de IA trabalhando neste projeto. As regras completas estão em `docs/PROJECT_RULES.md` — este arquivo é o mapa de entrada, não uma cópia do GDD.
@@ -20,16 +18,20 @@ Instruções práticas para qualquer agente de IA trabalhando neste projeto. As 
 Ler antes de modificar qualquer coisa, na ordem:
 
 1. `docs/PROJECT_RULES.md` — regras obrigatórias de comportamento, código, testes e Git.
-2. `docs/PRODUCT_DEFINITION.md` — o que o produto é.
-3. `docs/SCOPE.md` — limites e prioridades.
-4. `docs/GDD.md` — funcionamento do jogo.
-5. `docs/TECHNICAL_DESIGN.md` — arquitetura.
-6. `docs/decisions/DECISIONS.md` — registro central de decisões (CONFIRMED/PROPOSED/OPEN).
-7. Documentos específicos: NARRATIVE, CHARACTERS, KINGDOMS, ART_BIBLE, AUDIO_BIBLE, GAME_BALANCE, LEVEL_DESIGN, ENEMIES, BOSSES, ITEMS, QUESTS, UI_UX, ACCESSIBILITY, TEST_PLAN, ASSET_REGISTRY, THIRD_PARTY_LICENSES, ARCHITECTURE_DECISIONS, CHANGELOG, CONTROLS, GLOSSARY, CAMPAIGN_BEATS, SAVE_SCHEMA, SKILL_TREE_DESIGN, COMBAT_GATE, PENDING_DECISIONS, ENGINE_API, P24-archive.
-8. Mapa com "ler quando" de cada documento: `docs/INDEX.md`. Conteúdo morto fica em `docs/archive/` (referência histórica — não reanimar) e está listado em `.agentignore` na raiz: agentes não leem archive/, `build/`, `.godot/` nem binários de assets por padrão.
-9. Context7 (MCP em `.zcode/config.json`): docs de bibliotecas externas via `query-docs`. **Docs do projeto no Context7 (G56):** libraryId `/llmstxt/adventure-kitty_vercel_app_llms_txt` — 43 documentos publicados em https://adventure-kitty.vercel.app/llms.txt (espelho público de `docs/`, commit `2e0ceb1` do site). Após editar documentação no jogo: publicar o espelho (copiar `docs/` para o repo do site + push → Vercel) e refrescar a fonte no Context7. O caminho Docs7 (site `6fc573dde9684532`) foi DESCARTADO — exigia Docs7 Pro pago para repositório privado; o repo do jogo segue privado (gate PD-12/PD-30).
+2. `docs/GDD.md` — o que o produto é, limites/prioridades (§36) e funcionamento do jogo (absorve PRODUCT_DEFINITION e SCOPE — Fase 4 do plano de docs).
+3. `docs/TECHNICAL_DESIGN.md` — arquitetura.
+4. `docs/decisions/DECISIONS.md` — registro central de decisões (CONFIRMED/PROPOSED/OPEN).
+5. Documentos específicos: NARRATIVE, CHARACTERS (com glossário §8), KINGDOMS (com matriz da campanha §8), ART_BIBLE, AUDIO_BIBLE, GAME_BALANCE, LEVEL_DESIGN, ENEMIES_AND_BOSSES, ITEMS, QUESTS, UI_UX (com spec de sprites §12), CONTROLS_AND_ACCESSIBILITY, TEST_PLAN (com o gate de combate como §4.1), ASSET_REGISTRY, THIRD_PARTY_LICENSES, ARCHITECTURE_DECISIONS, CHANGELOG, SAVE_SCHEMA, SKILL_TREE_DESIGN, PENDING_DECISIONS, ENGINE_API, release/DISTRIBUTION, release/WEBSITE, P24-archive.
+6. Mapa com "ler quando" de cada documento: `docs/INDEX.md`. Conteúdo morto fica em `docs/archive/` (referência histórica — não reanimar) e está listado em `.agentignore` na raiz: agentes não leem archive/, `build/`, `.godot/` nem binários de assets por padrão.
+7. Context7 (MCP em `.zcode/config.json`): docs de bibliotecas externas via `query-docs`. **Docs do projeto no Context7 (G56):** libraryId `/llmstxt/adventure-kitty_vercel_app_llms_txt` - 43 documentos publicados em https://adventure-kitty.vercel.app/llms.txt (espelho público de `docs/`, commit `2e0ceb1` do site). Após editar documentação no jogo: publicar o espelho (copiar `docs/` para o repo do site + push → Vercel) e refrescar a fonte no Context7. O caminho Docs7 (site `6fc573dde9684532`) foi DESCARTADO - exigia Docs7 Pro pago para repositório privado; o repo do jogo segue privado (gate PD-12/PD-30).
 
 Divergência entre documentos: registrar, não resolver silenciosamente (PROJECT_RULES.md 2).
+
+**5 regras permanentes de documentação (PROJECT_RULES §2.1):** (1) um fato, um dono;
+(2) docs de estado descrevem só o presente — sem riscados/banners/supersession;
+(3) DECISIONS é append-only e é o único lugar de "antes/depois";
+(4) não documentar o que não existe;
+(5) gerar o que der para gerar a partir do código — apenas PROPOR, nunca implementar sem aprovação.
 - **Regra permanente:** toda instrução do criador vira atualização documental na MESMA rodada.
 
 ## Regras de decisão
@@ -84,7 +86,7 @@ Não afirmar que algo foi testado sem executar. Playtest manual continua obrigat
 ## Backlog do site oficial
 
 Durante qualquer tarefa, observe e registre oportunidades de melhoria para o site
-oficial do jogo em `docs/WEBSITE_FUTURE_IMPROVEMENTS.md` (regras e estados no próprio
+oficial do jogo em `docs/release/WEBSITE.md` (regras e estados no próprio
 documento). Não interrompa a tarefa para implementá-las; cite itens novos no relatório.
 Não misture esse backlog com o backlog de desenvolvimento do jogo.
 

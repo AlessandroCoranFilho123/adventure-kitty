@@ -1,7 +1,7 @@
 # Adventure Kitty — Documentação oficial de desenvolvimento
 
 > Jogo de ação-aventura 3D em terceira pessoa (Godot 4.7.2, GDScript, pt-BR,
-> Windows x64, uso pessoal do criador). Câmera third-person com lock-on,
+> Windows x64). Público e gratuito (N34). Câmera third-person com lock-on,
 > combate de postura com parry perfeito, 10 reinos e 10 sachês místicos.
 > Estilo visual: cel shading inspirado em Wind Waker (G39).
 > Contexto: documentação canônica do projeto; decisões CONFIRMED/PROPOSED/OPEN
@@ -9,48 +9,43 @@
 
 ## Documentos
 
-- [ACCESSIBILITY](https://adventure-kitty.vercel.app/docs/ACCESSIBILITY.md): Acessibilidade (Q25)
 - [AGENTS](https://adventure-kitty.vercel.app/docs/AGENTS.md): Mapa de entrada para agentes de IA — hierarquia de documentos, regras de decisão, código, validação e Git
 - [ARCHITECTURE_DECISIONS](https://adventure-kitty.vercel.app/docs/ARCHITECTURE_DECISIONS.md): ADRs numerados
 - [ART_BIBLE](https://adventure-kitty.vercel.app/docs/ART_BIBLE.md): Direção de arte (G39 cel shading Wind Waker)
 - [ASSET_REGISTRY](https://adventure-kitty.vercel.app/docs/ASSET_REGISTRY.md): Registro e procedência de todos os assets (PD-12/PD-30)
 - [AUDIO_BIBLE](https://adventure-kitty.vercel.app/docs/AUDIO_BIBLE.md): Direção de áudio (buses Music/SFX/Ambience, D17 sem voz)
-- [BLENDER_PIPELINE](https://adventure-kitty.vercel.app/docs/BLENDER_PIPELINE.md): Pipeline de assets 3D via Blender (lib_ak.py)
-- [BLOCKBENCH_PIPELINE](https://adventure-kitty.vercel.app/docs/BLOCKBENCH_PIPELINE.md): Pipeline via Blockbench
-- [BOSSES](https://adventure-kitty.vercel.app/docs/BOSSES.md): Chefes (Ignis D21, caninos N27)
-- [CAMPAIGN_BEATS](https://adventure-kitty.vercel.app/docs/CAMPAIGN_BEATS.md): Sequência de eventos da campanha
+- [CHANGELOG](https://adventure-kitty.vercel.app/docs/CHANGELOG.md): Resumo por marco do desenvolvimento
 - [CHARACTERS](https://adventure-kitty.vercel.app/docs/CHARACTERS.md): Fichas de personagens (Neko, Sabu, Ryco, sábios)
-- [COMBAT_GATE](https://adventure-kitty.vercel.app/docs/COMBAT_GATE.md): Gate formal do protótipo de combate (PASS integral)
-- [CONTROLS](https://adventure-kitty.vercel.app/docs/CONTROLS.md): Controles e remapeamento (D6/PD-21)
-- [ENEMIES](https://adventure-kitty.vercel.app/docs/ENEMIES.md): Inimigos comuns e minibosses
+- [CONTROLS_AND_ACCESSIBILITY](https://adventure-kitty.vercel.app/docs/CONTROLS_AND_ACCESSIBILITY.md): Controles, remapeamento (G46) e requisitos de acessibilidade
+- [ENEMIES_AND_BOSSES](https://adventure-kitty.vercel.app/docs/ENEMIES_AND_BOSSES.md): Inimigos comuns, minibosses e chefes
 - [ENGINE_API](https://adventure-kitty.vercel.app/docs/ENGINE_API.md): API nativa da Godot 4.7.2 verificada (dump/sonda, AudioStreamInteractive/BoneMap)
 - [GAME_BALANCE](https://adventure-kitty.vercel.app/docs/GAME_BALANCE.md): Valores de balanceamento (provisórios centralizados em combat_defaults.gd)
 - [GDD](https://adventure-kitty.vercel.app/docs/GDD.md): Funcionamento do jogo — design central
-- [GLOSSARY](https://adventure-kitty.vercel.app/docs/GLOSSARY.md): Termos canônicos
+- [GLM_HANDOFF](https://adventure-kitty.vercel.app/docs/GLM_HANDOFF.md): Handoff de desenvolvimento (histórico)
+- [INDEX](https://adventure-kitty.vercel.app/docs/INDEX.md): Mapa dos documentos — o que ler e quando
 - [ITEMS](https://adventure-kitty.vercel.app/docs/ITEMS.md): Itens, baús, Crunchies
 - [KINGDOMS](https://adventure-kitty.vercel.app/docs/KINGDOMS.md): Os 10 reinos (nomes oficiais O25)
 - [LEVEL_DESIGN](https://adventure-kitty.vercel.app/docs/LEVEL_DESIGN.md): Áreas, parkour, pontos de descanso
 - [NARRATIVE](https://adventure-kitty.vercel.app/docs/NARRATIVE.md): História, arco, revelações, cutscenes
 - [PENDING_DECISIONS](https://adventure-kitty.vercel.app/docs/PENDING_DECISIONS.md): Pendências do criador (PD-xx/DIA-xx) — nada implementado sem resposta
-- [PRODUCT_DEFINITION](https://adventure-kitty.vercel.app/docs/PRODUCT_DEFINITION.md): O que o produto é (uso pessoal D15, visão)
 - [PROJECT_RULES](https://adventure-kitty.vercel.app/docs/PROJECT_RULES.md): Regras obrigatórias de comportamento, código, testes e Git para qualquer agente
 - [QUESTS](https://adventure-kitty.vercel.app/docs/QUESTS.md): Missões e objetivos
 - [ROADMAP](https://adventure-kitty.vercel.app/docs/ROADMAP.md): Fases de produção e gates
-- [SAVE_SCHEMA](https://adventure-kitty.vercel.app/docs/SAVE_SCHEMA.md): Schema dos saves (v5)
-- [SCOPE](https://adventure-kitty.vercel.app/docs/SCOPE.md): Limites e prioridades P0–P3 e out of scope
+- [SAVE_SCHEMA](https://adventure-kitty.vercel.app/docs/SAVE_SCHEMA.md): Schema dos saves (v6)
 - [SKILL_TREE_DESIGN](https://adventure-kitty.vercel.app/docs/SKILL_TREE_DESIGN.md): Árvore de habilidades (G51; §8 pendente)
-- [SPRITE_INTEGRATION_SPEC](https://adventure-kitty.vercel.app/docs/SPRITE_INTEGRATION_SPEC.md): Registro de integração dos sprites de UI
-- [TECHNICAL_AUDIT](https://adventure-kitty.vercel.app/docs/TECHNICAL_AUDIT.md): Log de auditoria técnica (AK-xxx)
 - [TECHNICAL_DESIGN](https://adventure-kitty.vercel.app/docs/TECHNICAL_DESIGN.md): Arquitetura técnica e decisões de implementação
-- [TEST_PLAN](https://adventure-kitty.vercel.app/docs/TEST_PLAN.md): Suítes de teste e critérios
+- [TERRAIN_SPIKE_FASE4](https://adventure-kitty.vercel.app/docs/TERRAIN_SPIKE_FASE4.md): Spike técnico de terreno da Fase 4 (referência)
+- [TEST_PLAN](https://adventure-kitty.vercel.app/docs/TEST_PLAN.md): Suítes de teste, critérios e gate de combate (§4.1)
 - [THIRD_PARTY_LICENSES](https://adventure-kitty.vercel.app/docs/THIRD_PARTY_LICENSES.md): Licenças de terceiros
+- [TOOLBOX](https://adventure-kitty.vercel.app/docs/TOOLBOX.md): Avaliação de ferramentas e práticas de desenvolvimento
 - [UI_UX](https://adventure-kitty.vercel.app/docs/UI_UX.md): Telas e fluxo de interface (réplicas dos HTMLs do criador)
-- [WEBSITE_FUTURE_IMPROVEMENTS](https://adventure-kitty.vercel.app/docs/WEBSITE_FUTURE_IMPROVEMENTS.md): Backlog do site oficial (WS-xxx)
-- [asset_production/ASSET_BACKLOG](https://adventure-kitty.vercel.app/docs/asset_production/ASSET_BACKLOG.md): Planejamento de produção de assets
-- [asset_production/STYLE_GUIDE](https://adventure-kitty.vercel.app/docs/asset_production/STYLE_GUIDE.md): Paletas e formas para arte nova
-- [decisions/CANON_SUMMARY](https://adventure-kitty.vercel.app/docs/decisions/CANON_SUMMARY.md): Apenas decisões CONFIRMED, compacto (gerado; 202 canon)
+- [asset_production/ASSET_PIPELINE](https://adventure-kitty.vercel.app/docs/asset_production/ASSET_PIPELINE.md): Pipeline de produção de assets 3D (Blender/Blockbench, orçamentos e paleta)
+- [decisions/CANON_SUMMARY](https://adventure-kitty.vercel.app/docs/decisions/CANON_SUMMARY.md): Apenas decisões CONFIRMED, compacto (gerado; 215 canon)
 - [decisions/DECISIONS](https://adventure-kitty.vercel.app/docs/decisions/DECISIONS.md): Registro central de decisões (CONFIRMED/PROPOSED/OPEN) — fonte da verdade
-- [narrative/OPENING_CUTSCENE](https://adventure-kitty.vercel.app/docs/narrative/OPENING_CUTSCENE.md): Cutscene de abertura (refação pendente)
+- [narrative/OPENING_CUTSCENE](https://adventure-kitty.vercel.app/docs/narrative/OPENING_CUTSCENE.md): Cutscene de abertura (em refação)
+- [release/DISTRIBUTION](https://adventure-kitty.vercel.app/docs/release/DISTRIBUTION.md): Distribuição, build e requisitos de sistema
+- [release/PUBLIC_READINESS](https://adventure-kitty.vercel.app/docs/release/PUBLIC_READINESS.md): Auditoria de prontidão do repositório público
+- [release/WEBSITE](https://adventure-kitty.vercel.app/docs/release/WEBSITE.md): Backlog do site oficial (WS-xxx)
 
 ## Dados estruturados
 

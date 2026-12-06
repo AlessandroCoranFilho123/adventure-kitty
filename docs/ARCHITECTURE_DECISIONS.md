@@ -123,7 +123,7 @@ Formato: cada decisão possui **Status**, **Contexto**, **Decisão** e **Consequ
 **Status:** CONFIRMED — decisão de ambiente
 **Data:** 04/11/2026
 
-**Contexto:** a auditoria encontrou um repositório Git inicializado no diretório pessoal do usuário (`C:/Users/Alessandro`), sem commits, provavelmente acidental. A estrutura definida pelo criador prevê o projeto como repositório próprio com `.gitignore`.
+**Contexto:** a auditoria encontrou um repositório Git inicializado no diretório pessoal do usuário (`C:/Users/<usuário>`), sem commits, provavelmente acidental. A estrutura definida pelo criador prevê o projeto como repositório próprio com `.gitignore`.
 
 **Decisão:** inicializar repositório Git dentro de `Adventure Kitty/` (repositório aninhado; o externo permanece intocado) e versionar o projeto a partir dele.
 
@@ -138,7 +138,7 @@ Formato: cada decisão possui **Status**, **Contexto**, **Decisão** e **Consequ
 
 **Decisão:** plataforma mínima oficial: **Windows 10 22H2 ou superior (x64)**. Windows 7, 8 e 8.1 fora do escopo. Windows 11 e versões posteriores compatíveis com a engine incluídos. Nenhuma compatibilidade adicional sem aprovação (PROJECT_RULES.md, seção 5).
 
-**Consequências:** o requisito é pretendido, não comprovado — engine, renderizador e build exportada devem ser validados em hardware real. O ADR-003 perde a motivação ligada ao Windows 7, mas o renderizador Compatibility segue recomendado (provisoriamente): cobre GPUs antigas ainda presentes em máquinas com Windows 10 e é suficiente para 2D pixel art. A página do site deve ser atualizada (inconsistência registrada em RELEASE_PLAN.md §4). Compatibilidade do jogo não equivale ao suporte de segurança da Microsoft (fim do suporte geral do Windows 10: 14/10/2025).
+**Consequências:** o requisito é pretendido, não comprovado — engine, renderizador e build exportada devem ser validados em hardware real. O ADR-003 perde a motivação ligada ao Windows 7, mas o renderizador Compatibility segue recomendado (provisoriamente): cobre GPUs antigas ainda presentes em máquinas com Windows 10 e é suficiente para 2D pixel art. A página do site deve ser atualizada (inconsistência registrada em `release/WEBSITE.md` — WS-013). Compatibilidade do jogo não equivale ao suporte de segurança da Microsoft (fim do suporte geral do Windows 10: 14/10/2025).
 
 ## ADR-012 — Migração para jogo 3D de ação-aventura em terceira pessoa
 
@@ -155,7 +155,7 @@ Formato: cada decisão possui **Status**, **Contexto**, **Decisão** e **Consequ
 5. A implementação 2D sai da árvore ativa e permanece acessível no histórico Git (referência das regras). Nenhuma implementação dupla ativa.
 6. Visual 3D definitivo: cel shading WW — G39 (17/11/2026) encerrou o OPEN (estilos realista/low-poly/estilizado não decididos — DECISIONS.md O26). Placeholders legíveis (primitivas 3D com indicação de facing, telegraph e barras) durante o desenvolvimento.
 
-**Consequências:** prioridade de produção passa a ser a fundação 3D (movimento, câmera, combate) antes de qualquer conteúdo em escala. ADR-004 (resolução/stretch orientados a 2D) será reavaliado junto com a direção visual. Modelos/ambientes 3D exigem pipeline de arte novo — riscos registrados em SCOPE.md. Animação real usará `AnimationPlayer`/`AnimationTree` + `Skeleton3D` (placeholders usam transformações procedurais). `NavigationAgent3D` entra quando houver geometria de navegação real (arena plana usa movimento direto). Sensibilidade/inversão de câmera serão configuráveis (ACCESSIBILITY.md/UI_UX.md).
+**Consequências:** prioridade de produção passa a ser a fundação 3D (movimento, câmera, combate) antes de qualquer conteúdo em escala. ADR-004 (resolução/stretch orientados a 2D) será reavaliado junto com a direção visual. Modelos/ambientes 3D exigem pipeline de arte novo — riscos registrados em `GDD.md` (§36.10, ex-SCOPE §10.3). Animação real usará `AnimationPlayer`/`AnimationTree` + `Skeleton3D` (placeholders usam transformações procedurais). `NavigationAgent3D` entra quando houver geometria de navegação real (arena plana usa movimento direto). Sensibilidade/inversão de câmera serão configuráveis (CONTROLS_AND_ACCESSIBILITY.md, Parte II/UI_UX.md).
 
 ## ADR-013 — Resolução nativa do monitor e escala humana (deprecia PR5)
 

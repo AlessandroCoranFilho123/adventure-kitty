@@ -11,9 +11,7 @@
 | Documento | Ler quando |
 |---|---|
 | `PROJECT_RULES.md` | Sempre, antes da primeira mudança — regras de comportamento, código, testes e Git |
-| `PRODUCT_DEFINITION.md` | Para lembrar O QUE o produto é (escopo pessoal D15, visão) |
-| `SCOPE.md` | Antes de propor qualquer feature — limites, prioridades P0–P3, out of scope |
-| `GDD.md` | Antes de mexer em gameplay/sistemas — funcionamento do jogo |
+| `GDD.md` | O QUE o produto é (§28-§30), limites/prioridades (§36), funcionamento do jogo e pendências — absorve PRODUCT_DEFINITION e SCOPE (Fase 4) |
 | `TECHNICAL_DESIGN.md` | Antes de mexer em arquitetura/código — decisões técnicas e estrutura |
 | `ROADMAP.md` | Antes de planejar a próxima fase — gates de produção |
 | `docs/decisions/DECISIONS.md` | Antes de decidir QUALQUER coisa — registro central CONFIRMED/PROPOSED/OPEN |
@@ -24,34 +22,25 @@
 | Documento | Ler quando |
 |---|---|
 | `NARRATIVE.md` | Trabalhando história, arco, revelações, cutscenes |
-| `CHARACTERS.md` | Trabalhando personagens (Neko, Sabu, Ryco, sábios) |
-| `KINGDOMS.md` | Trabalhando os 10 reinos (nomes oficiais O25) |
-| `CAMPAIGN_BEATS.md` | Trabalhando a sequência de eventos da campanha |
+| `CHARACTERS.md` | Trabalhando personagens (Neko, Sabu, Ryco, sábios) + glossário canônico (§8) |
+| `KINGDOMS.md` | Trabalhando os 10 reinos (nomes oficiais O25) + matriz de eventos da campanha (§8) |
 | `GAME_BALANCE.md` | Qualquer valor numérico — provisórios só em `scripts/core/combat_defaults.gd` |
 | `LEVEL_DESIGN.md` | Trabalhando áreas, parkour, pontos de descanso |
-| `ENEMIES.md` | Trabalhando inimigos comuns/minibosses |
-| `BOSSES.md` | Trabalhando chefes (Ignis D21, caninos N27) |
+| `ENEMIES_AND_BOSSES.md` | Trabalhando inimigos comuns/minibosses e chefes (Ignis D21, caninos N27) |
 | `ITEMS.md` | Trabalhando itens, baús, Crunchies (D14) |
 | `QUESTS.md` | Trabalhando missões/objetivos (HUD e aba Missões) |
 | `SKILL_TREE_DESIGN.md` | Trabalhando a árvore de habilidades (G51; §8 conflitos pendentes) |
-| `UI_UX.md` | Trabalhando telas/interface (réplicas dos HTMLs do criador) |
-| `ACCESSIBILITY.md` | Trabalhando acessibilidade (Q25, aba Acessibilidade) |
-| `CONTROLS.md` | Trabalhando controles/remapeamento (PD-21 resolvida, D6 gamepad) |
-| `GLOSSARY.md` | Termos canônicos (Crunchies, sachê, postura...) |
+| `UI_UX.md` | Trabalhando telas/interface (réplicas dos HTMLs do criador) + spec de integração de sprites (§12) |
+| `CONTROLS_AND_ACCESSIBILITY.md` | Trabalhando controles/remapeamento (PD-21 resolvida, D6 gamepad) e acessibilidade (Q25) |
 
 ## Técnico
 
 | Documento | Ler quando |
 |---|---|
-| `ARCHITECTURE_DECISIONS.md` | Mudanças de arquitetura — ADRs numerados |
-| `COMBAT_GATE.md` | Antes de mexer em combate — gate formal do protótipo (PASS integral) |
-| `TEST_PLAN.md` | Antes de validar — as 7 suítes e critérios |
+| `ARCHITECTURE_DECISIONS.md` | Mudanças de arquitetura - ADRs numerados |
+| `TEST_PLAN.md` | Antes de validar - as 7 suítes, critérios e o gate de combate (§4.1) |
 | `SAVE_SCHEMA.md` | Trabalhando saves (v5; slots, .bak, corrupção) |
-| `TECHNICAL_AUDIT.md` | Contexto de auditorias — log AK-xxx |
-| `ENGINE_API.md` | Antes de usar API nativa não coberta pelos docs — dump/sonda da engine (verificado em 4.7.2) |
-| `BLENDER_PIPELINE.md` | Gerando assets 3D via Blender (`tools/blender/lib_ak.py`) |
-| `BLOCKBENCH_PIPELINE.md` | Gerando assets via Blockbench |
-| `SPRITE_INTEGRATION_SPEC.md` | Contexto dos sprites de UI do criador (procedência PD-12) |
+| `ENGINE_API.md` | Antes de usar API nativa não coberta pelos docs - dump/sonda da engine (verificado em 4.7.2) |
 
 ## Assets e licenças
 
@@ -62,8 +51,7 @@
 | `ASSET_REGISTRY.md` | Antes de criar/usar/remover assets — registro e procedência (PD-30) |
 | `THIRD_PARTY_LICENSES.md` | Antes de redistribuir ou integrar packs de terceiros |
 | `TOOLBOX.md` | Antes de adotar QUALQUER ferramenta nova — estado/gate/licença por área (G55) |
-| `asset_production/STYLE_GUIDE.md` | Produzindo arte nova (paletas, formas) |
-| `asset_production/ASSET_BACKLOG.md` | Planejando produção de assets |
+| `asset_production/ASSET_PIPELINE.md` | Produzindo assets 3D — guia de estilo (Parte I), backlog (Parte II), Blender (Parte III), Blockbench (Parte IV) |
 | `docs/licenses/assets-3d-pack/` | Licenças preservadas do pack 3D (PD-08) |
 
 ## Processo
@@ -72,7 +60,8 @@
 |---|---|
 | `CHANGELOG.md` | Registrando alterações documentais/build por data |
 | `GLM_HANDOFF.md` | Iniciando/encerrando sessão multi-sessão do protocolo GLM |
-| `WEBSITE_FUTURE_IMPROVEMENTS.md` | Trabalhando no site oficial (backlog separado do jogo) |
+| `release/DISTRIBUTION.md` | Distribuindo/publicando o jogo (canais N34, build, requisitos WS-013) |
+| `release/WEBSITE.md` | Trabalhando no site oficial (backlog separado do jogo) |
 
 ## Narrativa e decisões (subpastas)
 

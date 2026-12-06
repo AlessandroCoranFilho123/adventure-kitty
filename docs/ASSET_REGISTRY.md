@@ -3,7 +3,7 @@
 > **Projeto:** Adventure Kitty
 > **Documento:** Asset Registry
 > **Versão:** 2.3 (migração 3D — ADR-012)
-> **Última atualização:** 15/11/2026
+> **Última atualização:** 04/12/2026 (corações §2.0.2)
 > **Status:** Registro vivo
 > **Referências:** ART_BIBLE.md, THIRD_PARTY_LICENSES.md
 
@@ -33,10 +33,10 @@ Inventário de todos os assets do projeto, com proveniência e condições de us
 | `assets/sprites/MenuButton.png` (1510×206) | Barra de madeira larga | Nine-patch dos botões de menu (tema Button) |
 | `assets/sprites/Container1.png` (281×292) | Painel de madeira arredondado | Nine-patch de painéis (pausa, inventário, resumo, diálogo, descrição) |
 | `assets/sprites/SquareMenuButton.png` (152×160) | Slot quadrado de madeira | Slots do inventário |
-| `assets/sprites/Selected.png` (32×32) | Colchetes de seleção | Indicador do slot selecionado no inventário |
-| `assets/sprites/MenuButton2.png` (378×160) | Barra de madeira menor | Barra de descrição do inventário |
+| ~~`assets/sprites/Selected.png` (32×32)~~ | ~~Colchetes de seleção~~ | ~~Indicador do slot selecionado no inventário~~ — **REMOVIDO (04/12/2026, criador): sem uso desde a réplica flat do inventário (G46); PD-12 encerra-se para este arquivo** |
+| ~~`assets/sprites/MenuButton2.png` (378×160)~~ | ~~Barra de madeira menor~~ | ~~Barra de descrição do inventário~~ — **REMOVIDO (04/12/2026, criador): sem uso desde as réplicas flat (G44–G46); PD-12 encerra-se para este arquivo** |
 | `assets/sprites/RoundMenuButton.png` (362×160) | Botão pílula | Não utilizado — reservado (evita misturar formas de botão na mesma tela) |
-| `assets/sprites/Hotbar.png` (137×148) | Slot escuro (hotbar) | Não utilizado — reservado para hotbar/atalhos futuros |
+| ~~`assets/sprites/Hotbar.png` (137×148)~~ | ~~Slot escuro (hotbar)~~ | ~~Não utilizado - reservado~~ — **REMOVIDO (04/12/2026, criador): sem uso; PD-12 encerra-se para este arquivo** |
 | `assets/sprites/Map.png` (224×224) | Pergaminho de mapa | Não utilizado — será integrado na tela de mapa (O14/G28) |
 | `assets/sprites/Setting menu.png` (256×144) | Molde de settings com texto "SETTINGS" pré-renderizado | Não utilizado — texto embutido em inglês em baixa resolução conflita com a tipografia própria |
 
@@ -48,22 +48,29 @@ Inventário de todos os assets do projeto, com proveniência e condições de us
 | Arquivo derivado | Origem | Uso |
 |---|---|---|
 | `assets/ui/generated/menu_button_488.png` (488×88) | MenuButton.png | Nine-patch dos botões |
-| `assets/ui/generated/menu_button2_244.png` (244×104) | MenuButton2.png | Barra de descrição do inventário |
-| `assets/sprites/ui_map_locked.png` (512×512) | Pergaminho-base do mapa (bloqueado) | Minimapa da HUD, canto inferior esquerdo, 128×128 (spec: SPRITE_INTEGRATION_SPEC.md) |
+| ~~`assets/ui/generated/menu_button2_244.png` (244×104)~~ | ~~MenuButton2.png~~ | ~~Barra de descrição do inventário~~ — **REMOVIDO (04/12/2026 — origem removida pelo criador; sem uso no código)** |
+| `assets/sprites/ui_map_locked.png` (512×512) | Pergaminho-base do mapa (bloqueado) | Minimapa da HUD, canto inferior esquerdo, 128×128 (spec: UI_UX.md §12) |
 | `assets/ui/generated/container1_half.png` (141×146) | Container1.png | Nine-patch de painéis |
-| `assets/ui/generated/hotbar_slot.png` (69×74) | Hotbar.png | Casa dos slots do inventário (AK-105) |
+| ~~`assets/ui/generated/hotbar_slot.png` (69×74)~~ | ~~Hotbar.png~~ | ~~Casa dos slots do inventário (AK-105)~~ — **REMOVIDO (04/12/2026 — origem removida pelo criador; sem uso no código)** |
 
 ## 2.0.2. Sprites pixel art de gameplay — autoria do criador confirmada (10/11/2026)
 
-**Origem:** criados pelo próprio criador (autoria CONFIRMADA — Q22, 12/11/2026; distinção
-dos sprites do pacote de UI de §2.0.1, cuja proveniência original segue DESCONHECIDA — PD-12).
-Formato dos campos conforme §3.
+**Origem:** criados pelo próprio criador (autoria CONFIRMADA - Q22, 12/11/2026; distinção
+dos sprites do pacote de UI de §2.0.1, cuja proveniência original segue DESCONHECIDA - PD-12).
+Formato dos campos conforme §3. **Licença (PD-42 RESOLVIDA, 05/12/2026): os assets de
+autoria do criador deste projeto são CC0 1.0 (domínio público) — nota em `LICENSE`.**
+
+**Revisão 04/12/2026 (N34/PD-47):** os três corações de UI foram substituídos por
+versões novas em pixel art do criador (mesmos caminhos, 32×32) e acrescentado
+`ui_heart_crack.png`; uso em `HeartSlot`/`HeartsRow` (`scripts/ui3d/`), com transição
+de dano animada (tremor + rachadura na metade perdida).
 
 | Arquivo | Tipo | Origem | Licença | Uso comercial | Registro |
 |---|---|---|---|---|---|
-| `assets/sprites/ui_heart_full.png` (32×32) | sprite | criador (autoria própria) | do criador | proveniência registrada (D15: sem venda) | 10/11/2026, SPRITE_INTEGRATION_SPEC.md §2 |
-| `assets/sprites/ui_heart_half.png` (32×32) | sprite | criador (autoria própria) | do criador | idem | 10/11/2026 |
-| `assets/sprites/ui_heart_empty.png` (32×32) | sprite | criador (autoria própria) | do criador | idem | 10/11/2026 |
+| `assets/sprites/ui_heart_full.png` (32×32) | sprite | criador (autoria própria) | do criador | proveniência registrada (D15: sem venda) | 10/11/2026, UI_UX.md §12; revisão pixel art 04/12/2026 |
+| `assets/sprites/ui_heart_half.png` (32×32) | sprite | criador (autoria própria) | do criador | idem | 10/11/2026; revisão pixel art 04/12/2026 |
+| `assets/sprites/ui_heart_empty.png` (32×32) | sprite | criador (autoria própria) | do criador | idem | 10/11/2026; revisão pixel art 04/12/2026 |
+| `assets/sprites/ui_heart_crack.png` (32×32) | sprite | criador (autoria própria) | do criador | idem | 04/12/2026 (rachadura da transição de dano da HUD) |
 | `assets/sprites/ui_hotbar_primary.png` (96×96) | sprite | criador (autoria própria) | do criador | idem | 10/11/2026 |
 | `assets/sprites/ui_hotbar_secondary.png` (80×80) | sprite | criador (autoria própria) | do criador | idem | 10/11/2026 |
 | `assets/sprites/item_sword.png` (64×64) | sprite | criador (autoria própria) | do criador | idem | 10/11/2026 |
@@ -71,31 +78,49 @@ Formato dos campos conforme §3.
 | `assets/sprites/ui_crunchies_icon.png` (32×32) | sprite | criador (autoria própria) | do criador | idem | 10/11/2026 (ícone oficial — D14/A3) |
 | `assets/sprites/ui_map_locked.png` (512×512) | sprite | criador (autoria própria) | do criador | idem | 10/11/2026 (minimapa — §2.1 do SPRITE_INTEGRATION_SPEC) |
 
-## 2.0.3. Assets entregues pelo criador em 14–15/11/2026 (integrados — ex-staging `assets/temp/`)
+## 2.0.4. Substituições IA/procedural dos assets classe C (05/12/2026 — refinadas em 06/12/2026)
 
-Entregues pelo criador em staging e integrados em 15/11/2026 (nomes renomeados para o
-padrão snake_case do projeto). **Proveniência ORIGINAL a confirmar arquivo a arquivo
-(PD-30)** — o kit modular trouxe LICENSE/README próprios (CC0 comprovado); os demais não
-declaram origem. Não redistribuir (site/galeria) até esclarecer (Q22/D15).
+**Origem:** gerados por IA (opencode/grok-imagine-image-2.0) ou sintetizados/modelados por script, a pedido do criador, para remover do repositório os **18 arquivos do lote de 05/12/2026 — 17 de proveniência desconhecida (PD-30/31/12) + `main_screen.png`, incluída por engano** (gate §6.4 do PUBLIC_READINESS). **Licença: CC0 (PD-42).** As 3 imagens IA (`ui_dialog_background`, `sabu_portrait`, `grass_kirigakure_ground`) têm os MESMOS caminhos dos antigos; o piso `sabu_house_floor.png` é procedural; os áudios trocaram `.mp3`→`.wav` (referências atualizadas); os 3 modelos trocaram `.glb`→`.obj` com cenas-wrapper. **`main_screen.png` NÃO é substituição:** é a imagem OFICIAL do criador (G40/G62) — o lote a trocou por engano e ela foi restaurada em 06/12/2026. **Refinamento (06/12/2026):** as imagens restantes foram refeitas/ajustadas por scripts PIL — grama e piso tileáveis e coerentes, pergaminho sem artefatos e retrato do Sabu com manto roxo (N33) e sem selo. **PD-30/PD-31/PD-12 RESOLVIDAS** — os arquivos antigos foram removidos do repositório e o histórico foi limpo por filter-repo (autorizado pelo criador; receita em `release/PUBLIC_READINESS.md` §6.5).
 
 | Arquivo | Tipo | Origem | Licença | Uso | Registro |
 |---|---|---|---|---|---|
-| `assets/sprites/ui_dialog_background.png` (1090×330) | sprite | criador (proveniência a confirmar — PD-30) | a confirmar | fundo pergaminho do DialogueBox e da barra de narração da cutscene (textura esticada proporcionalmente ao painel; texto em tinta escura) | 15/11/2026 |
-| `assets/environment/kirigakure/grass_kirigakure_ground.png` (1024×1024) | textura | criador (a confirmar — PD-30) | a confirmar | albedo do chão de Kirigakure (tiling 16×16 — `kirigakure_environment.tscn`) | 15/11/2026 |
-| `assets/audio/music/main_menu_theme.mp3` | áudio | **criador — NOVO tema da tela inicial (`Tela inicial.mp3`, 2:24, 18/11/2026); substitui o anterior que 'enjoava rápido' (removido; proveniência a confirmar — PD-30)** | a confirmar | tema do menu principal em loop tocando a faixa INTEIRA, fade-in 1,8 s, −8 dB (G40) | 18/11/2026 |
-| `assets/sprites/sabu_portrait.png` (19×24) | sprite | **placeholder** — frame frontal recuperado do `sabu_sheet.png` da era 2D (histórico Git, sprite gerado por ferramenta — ASSET_REGISTRY §2.3) | do projeto | retrato do Sabu nos pop-ups do tutorial (G35); **substituir por arte do criador (PD-31)** | 15/11/2026 |
-| `assets/environment/kirigakure/sabu_house_floor.jpg` | textura | criador (a confirmar — PD-30) | a confirmar | piso do interior da casa de Sabu (tiling 4×3 — `house.gd`) | 16/11/2026 |
+| `assets/audio/music/main_menu_theme.wav` (96 s, mono 22 kHz) | música | **procedural — sintetizada por script (PLACEHOLDER marcado)**; o criador compõe a definitiva (G33) | CC0 (PD-42) | tema do menu (loop — main_menu.gd) | 05/12/2026 |
+| `assets/audio/music/japanese.wav` (58 s, mono 22 kHz) | música | procedural (PLACEHOLDER marcado) | CC0 (PD-42) | tema de Kirigakure (RegionMusic) | 05/12/2026 |
+| `assets/audio/music/cutscene.wav` (62 s, mono 22 kHz) | música | procedural (PLACEHOLDER marcado) | CC0 (PD-42) | abertura (CutsceneMusic) | 05/12/2026 |
+| `assets/audio/sfx/ui/ui_hover.wav` (0,2 s, mono 22 kHz) | SFX | procedural (PLACEHOLDER marcado) | CC0 (PD-42) | hover de botões (UiTheme) | 05/12/2026 |
+| `assets/sprites/ui_dialog_background.png` (1090×330) | sprite | **procedural — pergaminho gerado por script (PIL) em 06/12/2026**, refinando a substituição IA de 05/12/2026 (removeu artefatos das bordas) | CC0 (PD-42) | fundo pergaminho do DialogueBox e da barra de narração da cutscene (esticada proporcionalmente; texto em tinta escura) | 06/12/2026 |
+| `assets/environment/kirigakure/grass_kirigakure_ground.png` (512×512) | textura | **procedural — gerada por script (PIL) em 06/12/2026**, refinando a substituição IA de 05/12/2026 (tileável, lâminas/trevos/flores; sem vinheta) | CC0 (PD-42) | albedo do chão de Kirigakure (tiling — `kirigakure_environment.tscn`) | 06/12/2026 |
+| `assets/sprites/sabu_portrait.png` (64×64) | sprite | **retrato IA de 05/12/2026 refinado por script (PIL) em 06/12/2026** — manto/capuz roxos (N33), rosto mais legível e sem o selo do canto; substitui o placeholder PD-31 | CC0 (PD-42) | retrato do Sabu nos pop-ups do tutorial (G35) | 05/12/2026; 06/12/2026 |
+| `assets/environment/props/treasure_chest_base.obj` · `assets/environment/props/treasure_chest_base.mtl` · `assets/environment/props/treasure_chest_lid.obj` · `assets/environment/props/treasure_chest_lid.mtl` | modelo 3D (malha + material) | **script do projeto** (`tools/blender/assets/treasure_chest.py` — PR19); tampa com origem na dobradiça | CC0 (PD-42) | baú interativo (chest_model.tscn — anima em X, chest.gd) | 05/12/2026 |
+| `assets/environment/props/fallen_log.obj` · `assets/environment/props/fallen_log.mtl` | modelo 3D (malha + material) | script do projeto (`tools/blender/assets/fallen_log.py`) | CC0 (PD-42) | tronco caído (log_new.tscn) | 05/12/2026 |
+| `assets/environment/props/oak_stump.obj` · `assets/environment/props/oak_stump.mtl` | modelo 3D (malha + material) | script do projeto (`tools/blender/assets/oak_stump.py`) | CC0 (PD-42) | toco oco (stump_new.tscn) | 05/12/2026 |
+| `assets/environment/kirigakure/sabu_house_floor.png` (512×512) | textura (tile de tábuas) | **procedural — gerada por script (PIL)**, a pedido do criador; substitui o `sabu_house_floor.jpg` PD-30; **refinada em 06/12/2026** (tábuas em tons de madeira coerentes, sem faixas coloridas) | CC0 (PD-42) | piso do interior da casa de Sabu (tiling — `house.gd`) | 05/12/2026; 06/12/2026 |
+| `scenes/prototype3d/chest_model.tscn` · `scenes/world/log_new.tscn` · `scenes/world/stump_new.tscn` | cenas-wrapper | montadas apontando para os meshes acima | — | integração no lugar dos .glb | 05/12/2026 |
+
+## 2.0.3. Assets entregues pelo criador em 14–15/11/2026 (integrados — ex-staging `assets/temp/`)
+
+Entregues pelo criador em staging e integrados a partir de 15/11/2026 (nomes renomeados para o
+padrão snake_case do projeto). A coluna Origem registra a proveniência de cada arquivo; os de
+proveniência desconhecida foram **substituídos em 05/12/2026** (PD-30) e aparecem como REMOVIDOS.
+O kit modular Quaternius tem LICENSE/README próprios (CC0 comprovado). Com o jogo público e
+gratuito (N34) e PD-30 resolvida, os assets do criador e os CC0 podem ser redistribuídos.
+
+| Arquivo | Tipo | Origem | Licença | Uso | Registro |
+|---|---|---|---|---|---|
+| `assets/sprites/ui_dialog_background.png` (1090×330) | sprite | **ORIGINAL REMOVIDO (05/12/2026 — o caminho agora contém o pergaminho procedural, §2.0.4)** | — | — | — |
+| `assets/audio/music/main_menu_theme.mp3` | áudio | criador — tema da tela inicial (`Tela inicial.mp3`, 2:24, 18/11/2026; proveniência original a confirmar — PD-30) | a confirmar | **REMOVIDO (05/12/2026 — substituído por `main_menu_theme.wav` procedural, §2.0.4)** | 18/11/2026 |
+| `assets/environment/kirigakure/sabu_house_floor.jpg` | textura | criador (a confirmar — PD-30) | a confirmar | **REMOVIDO (05/12/2026 — substituído por `sabu_house_floor.png` procedural, §2.0.4)** | 16/11/2026 |
 | `assets/environment/props/common_sword.obj` + `.mtl` | modelo 3D | **gerado por script do projeto** (`tools/blender/assets/common_sword.py` + `lib_ak.py` — Fase 4 do pipeline; valida 1,00 m / 936 tris / paleta do guia; fotos em `build/blender_review/common_sword/`; prova toon: `tests/pilot_toon_sword.tscn` → `build/captures/pilot/02_espada_toon.png`). Substitui o glb do piloto PR19 (removido; o addon glTF do 5.3 segue instável — OBJ é o formato do pipeline) | do projeto | Espada Comum visual no WeaponPivot do player (O5: dano 10; G35: baú da mata); punta −Z, pivô na empunhadura | 18/11/2026 |
 | `assets/environment/props/sabu_sanctuary.obj` + `.mtl` | modelo 3D | **gerado por script do projeto** (`tools/blender/build_sabu_sanctuary.py` — Blender 5.3 headless, PR19; OBJ+MTL manual porque o addon glTF do 5.3 está quebrado) | do projeto | Santuário do boss ao norte de Kirigakure (G38); colisores Godot-side no tscn; importa como Mesh (MeshInstance3D) | 16/11/2026 |
 | `assets/environment/props/stone_lantern.obj` + `.mtl` | modelo 3D | **gerado por script do projeto** (`tools/blender/assets/stone_lantern.py` + `tools/blender/lib_ak.py` — Blender 5.3 com janela, PR19; glTF instável no 5.3 → fallback OBJ; validador PASS: 1,63 m, 572 tris ≤600, origem na base, paleta do guia) | do projeto | **PILOTO do guia de estilo (Fase 2 — STYLE_GUIDE/G39)**: lanterna de pedra ishidōrō cel shading; fotos de revisão em `build/blender_review/stone_lantern/`; prova do toon em Godot: `tests/pilot_toon_lantern.tscn` → `build/captures/pilot/` | 17/11/2026 |
 | `assets/shaders/toon.gdshader` + `outline.gdshader` | shaders (PROPOSED) | **gerados por este projeto** (Fase 2 do pipeline) | do projeto | toon em 2 bandas (G39) + outline inverted-hull como next pass; aplicado ao piloto no Compatibility | 17/11/2026 |
 | `assets/audio/music/kirigakure_theme.mp3` | áudio | criador (a confirmar — PD-30) | a confirmar | ~~tema da região~~ **REMOVIDO (G51 — substituído por japanese.mp3)** | 16/11/2026 |
 | `assets/environment/furniture/` (156 gltf + bins + atlas T_Trim_*_BaseColor/Normal/ORM) | pacote de mobília 3D | **@Quaternius — Fantasy Props MegaKit (Standard, versão FREE)** — **RESOLVIDO 16/11/2026**: `License_Standard.txt` do pack confirma "Models by @Quaternius" | **CC0 1.0 (comprovado pela licença do pack, preservada em docs/licenses/)** | móveis de interior/mercado (mesas, camas, estantes, poções, pergaminhos, lanternas, bancas...) — casa de Sabu mobiliada em 16/11/2026; demais peças reservadas para os 10 reinos | 16/11/2026 |
-| `assets/environment/props/treasure_chest.glb` | modelo 3D | criador (a confirmar — PD-30; material do pack declara "Pixel Chest — baked Blendkit experiment (Royalty Free)") | a confirmar | visual do baú interativo (`chest.tscn` — tampa animada via nó `ChestLid` do GLB) | 15/11/2026 |
-| `assets/environment/props/fallen_woodland_oak_log.glb` | modelo 3D | criador (a confirmar — PD-30; material "FGA119_DECAYED_OAK_NEAREST") | a confirmar | decoração de Kirigakure — 2 instâncias em `kirigakure_environment.tscn` (sem colisão por enquanto) | 15/11/2026 |
-| `assets/environment/props/hollow_veteran_oak_stump.glb` | modelo 3D | criador (a confirmar — PD-30; material "FGA117_AGED_OAK_NEAREST") | a confirmar | decoração de Kirigakure — 2 instâncias em `kirigakure_environment.tscn` (sem colisão por enquanto) | 15/11/2026 |
-| `assets/ui/main_screen.png` (1672×941) | imagem de fundo | **criador — "imagem oficial da tela de fundo do jogo" (MainScreen.png; proveniência a confirmar — PD-30)** | a confirmar | fundo do menu principal com shader de vinheta/blur respirando (G40) | 17/11/2026 |
-| `assets/audio/sfx/ui/ui_hover.mp3` | sfx de interface | **criador (Options.mp3; proveniência a confirmar — PD-30)** | a confirmar | som de hover das opções do menu (G40) | 17/11/2026 |
+| `assets/environment/props/treasure_chest.glb` | modelo 3D | criador (a confirmar — PD-30; material do pack declara "Pixel Chest — baked Blendkit experiment (Royalty Free)") | a confirmar | **REMOVIDO (05/12/2026 — substituído por `treasure_chest_base/lid.obj` + `.mtl` procedurais, §2.0.4)** | 15/11/2026 |
+| `assets/environment/props/fallen_woodland_oak_log.glb` | modelo 3D | criador (a confirmar — PD-30; material "FGA119_DECAYED_OAK_NEAREST") | a confirmar | **REMOVIDO (05/12/2026 — substituído por `fallen_log.obj` + `.mtl` procedurais, §2.0.4)** | 15/11/2026 |
+| `assets/environment/props/hollow_veteran_oak_stump.glb` | modelo 3D | criador (a confirmar — PD-30; material "FGA117_AGED_OAK_NEAREST") | a confirmar | **REMOVIDO (05/12/2026 — substituído por `oak_stump.obj` + `.mtl` procedurais, §2.0.4)** | 15/11/2026 |
+| `assets/ui/main_screen.png` (1672×941) | imagem de fundo | **criador (autoria própria) — imagem OFICIAL do menu (`MainScreen.png`), confirmada pelo criador em 06/12/2026; NÃO é placeholder nem asset de proveniência desconhecida (G62)** | do criador (CC0 — PD-42) | fundo do menu principal com vinheta/blur respirando (G40) | 17/11/2026 |
+| `assets/audio/sfx/ui/ui_hover.mp3` | sfx de interface | criador (`Options.mp3`; proveniência a confirmar — PD-30) | a confirmar | **REMOVIDO (05/12/2026 — substituído por `ui_hover.wav` procedural, §2.0.4)** | 17/11/2026 |
 | `assets/environment/props/torii.obj` + `.mtl` | modelo 3D | **gerado por script do projeto** (`tools/blender/assets/torii.py` + `lib_ak.py` — Fase 4; valida 3,76 m × 3,30 m / 824 tris ≤3000 / paleta vermelho sagrado; fotos em `build/blender_review/torii/`; prova toon: `tests/pilot_toon_torii.tscn` → `build/captures/pilot/03_torii_toon.png`) | do projeto | Torii vermelho de Kirigakure (M5/N33); pivô na base, frente −Z; substituirá o procedural da cena quando o level design definir as locações (quantidade OPEN — N33) | 18/11/2026 |
 | `assets/environment/props/sabu_staff.obj` + `.mtl` | modelo 3D | **gerado por script do projeto** (`tools/blender/assets/sabu_staff_sash.py` — Fase 4; valida 1,06 m / ≤600 tris / paleta madeira; sem bevel — sub-pixel em prop pequeno, outline do toon define arestas) | do projeto | **Cajado-bengala de Sabu** (A-11/N33: madeira simples, ponta em espiral); pivô na base; compõe o modelo do Sabu na Fase 5 | 18/11/2026 |
 | `assets/environment/props/sabu_sash.obj` + `.mtl` | modelo 3D | **gerado por script do projeto** (mesmo script do cajado — Fase 4; valida 0,29 m / 292 tris / paleta verde) | do projeto | **Cinta de Sabu com 1 frasco verde** (A-12/N33); compõe o modelo do Sabu na Fase 5 | 18/11/2026 |
@@ -213,11 +238,11 @@ Registro:         data e responsável
 
 - **CC0:** aceito sem restrições.
 - **CC-BY:** aceito **com atribuição completa** registrada aqui e em THIRD_PARTY_LICENSES.md.
-- **NC (NonCommercial): VETADO** — mesmo no escopo pessoal (D15); critério conservador mantido (Q21).
+- **NC (NonCommercial): VETADO** — mesmo no escopo pessoal (D15); critério conservador mantido (Q21). **Atualizado por N34 (03/12/2026):** o jogo é público e gratuito; NC permanece vetado para evitar restrições de distribuição.
 - Todo asset registrado com: nome, autor, fonte/URL, licença, data, modificações, atribuição exigida, local no repositório e evidência (arquivo de licença).
 - **Mixamo:** avaliação pendente (termos oficiais; licença de personagem ≠ de animação).
 - **Personagens (Neko, Sabu, Ryco, cães, nove sábios): exigirão modelagem própria** (Q20) — gato antropomórfico gratuito é raro.
-- **D15 não é autorização automática de direitos autorais:** uso pessoal não elimina proveniência nem restrições; sprites/áudios de proveniência desconhecida (PD-12/PD-13/PD-14) **não devem ser redistribuídos** (site/galeria) até esclarecer.
+- **D15 não é autorização automática de direitos autorais** — **SUPERSEDED POR N34 (03/12/2026):** o jogo é público e gratuito; proveniência e restrições continuam registradas; sprites/áudios de proveniência desconhecida (PD-12/PD-13/PD-14) **não devem ser redistribuídos** (site/galeria) até esclarecer ou substituição.
 
 # 4. Regras
 
