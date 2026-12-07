@@ -1,4 +1,4 @@
-# 🐱 Adventure Kitty
+# Adventure Kitty
 
 **Site oficial do jogo Adventure Kitty** – Página de apresentação de um jogo de aventura em plataforma que estou desenvolvendo. Reúne a história do jogo e os requisitos do sistema, com download previsto para uma versão futura.
 
@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 </div>
 
-## 🔗 Acessar o site
+## Acessar o site
 
 Hospedado gratuitamente na Vercel:
 
@@ -19,7 +19,7 @@ Hospedado gratuitamente na Vercel:
 
 </div>
 
-## 📸 Capturas de tela
+## Capturas de tela
 
 <div align="center">
   <img src="/imagens/captura_de_tela1.webp" alt="Visão do site em desktop: seção inicial" width="100%" />
@@ -27,19 +27,19 @@ Hospedado gratuitamente na Vercel:
   <img src="/imagens/captura_de_tela3.webp" alt="Visão do site em desktop: requisitos do sistema" width="100%" />
 </div>
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 - **Design responsivo** – adaptado para desktop, tablet e celulares
 - **Navegação por âncoras** – rolagem suave entre as seções, com compensação do menu fixo
 - **Animações discretas** – transições de hover na navegação e nos cartões de requisitos
 - **UI moderna** – tema escuro com paleta própria e tipografia dedicada
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - HTML5
 - CSS3 (variáveis customizadas, Flexbox, `clamp()`)
 
-## 📁 Estrutura do projeto
+## Estrutura do projeto
 
 ```
 AdventureKitty/
@@ -54,7 +54,7 @@ AdventureKitty/
     └── favicon.ico
 ```
 
-## ▶️ Como executar localmente
+## Como executar localmente
 
 O site é estático e não depende de build. Basta abrir o `index.html` no navegador ou servir a pasta raiz do projeto (recomendado, pois os caminhos são absolutos):
 
@@ -64,7 +64,7 @@ python -m http.server 8080
 # depois acesse http://localhost:8080
 ```
 
-## ℹ️ Estado do projeto
+## Estado do projeto
 
 - O jogo Adventure Kitty está **em desenvolvimento**; enquanto isso, o botão da seção inicial permanece desabilitado.
 - Dados de requisitos e de história refletem o planejamento atual do jogo e podem mudar.
